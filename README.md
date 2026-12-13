@@ -1,4 +1,7 @@
-ASL Learning Platform - Complete Project Structure
+# ASL Learning Platform - Complete Project Structure
+
+<img align="right" width="225" src="signlingo-seal.gif" alt="The SignLingo seal waves, hugs a heart, peeks over its shoulder, then flops onto its belly" />
+
 Overview
 A full-stack web application for learning American Sign Language (ASL) featuring:
 
